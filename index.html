@@ -95,104 +95,104 @@
 </script>
 
 
-<!-- Start VWO Async V3.0 SmartCode -->
-        <link rel="preconnect" href="https://dev.visualwebsiteoptimizer.com"/>
-        <script type="text/javascript" id="vwoCode">
-     const params = new URLSearchParams(window.location.search);
-     const accId = parseInt(params.get("id"));
-     const accountId = accId || 1310866;
-     console.log("Account-Id ->", accountId);
-     /* eslint-disable no-undef */
-			
-            window._vwo_code || (function() {
-                var account_id = accountId
-                  , version = 3.0
-                  , settings_tolerance = 2000
-                  , hide_element = 'body'
-                  , hide_element_style = 'opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important;transition:none !important';
-                /* DO NOT EDIT BELOW THIS LINE */
-                var n = window
-                  , i = document;
-                if (-1 < i.URL.indexOf('__vwo_disable__') || n._vwo_code)
-                    return;
-                var t = !1
-                  , r = i.currentScript
-                  , nonce = r && r.nonce
-                  , e = {
-                    sT: settings_tolerance,
-                    hES: hide_element_style,
-                    hE: hide_element
-                };
-                try {
-                    e = Object.assign(e, JSON.parse(localStorage.getItem('_vwo_' + account_id + '_config')))
-                } catch (e) {}
-                var code = {
-                    script: r,
-                    nonce: nonce,
-                    settings_tolerance: function() {
-                        return e.sT
-                    },
-                    hide_element: function() {
-                        return performance.getEntriesByName('first-contentful-paint')[0] ? '' : e.hE
-                    },
-                    hide_element_style: function() {
-                        return '{' + e.hES + '}'
-                    },
-                    getVersion: function() {
-                        return version
-                    },
-                    finish: function() {
-                        var e;
-                        !t && (t = !0,
-                        e = i.getElementById('_vis_opt_path_hides')) && e.parentNode.removeChild(e)
-                    },
-                    finished: function() {
-                        return t
-                    },
-                    addScript: function(e, s) {
-                        n.fetch && fetch(e, {
-                            priority: 'high',
-                            signal: s && s.signal
-                        }).then(function(e) {
-                            if (!e.ok)
-                                throw 0;
-                            return e.text()
-                        }).then(function(s) {
-                            if (!t) {
-                                var o = i.createElement('script');
-                                try {
-                                    Object.defineProperty(o, 'src', {
-                                        value: e
-                                    })
-                                } catch (e) {}
-                                nonce && o.setAttribute('nonce', nonce),
-                                o.text = s,
-                                i.head.appendChild(o)
-                            }
-                        }).catch(function() {
-                            code.finish()
-                        })
-                    },
-                    init: function() {
-                        var s = n.AbortController && new AbortController;
-                        n._vwo_settings_timer = setTimeout(function() {
-                            code.finish(),
-                            s && s.abort()
-                        }, this.settings_tolerance());
-                        var e, t = this.hide_element();
-                        t && ((e = i.createElement('style')).id = '_vis_opt_path_hides',
-                        nonce && e.setAttribute('nonce', nonce),
-                        e.textContent = t + this.hide_element_style(),
-                        i.head.appendChild(e)),
-                        this.addScript('https://dev.visualwebsiteoptimizer.com/tag/' + account_id + '.js', s)
+<!-- Start Wingify Async V3.0 SmartCode -->
+<link rel="preconnect" href="https://edge.wingify.net"/>
+<script type="text/javascript">
+    window._wingify_code || (function() {
+        const params = new URLSearchParams(window.location.search); 
+		const accId = parseInt(params.get("id")); 
+		const accountId = accId || 1310866; console.log("Account-Id ->", accountId); /* eslint-disable no-undef */
+		
+        var account_id = accountId
+          , version = 3.0
+          , settings_tolerance = 2000
+          , hide_element = 'body'
+          , hide_element_style = 'opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important;transition:none !important';
+        /* DO NOT EDIT BELOW THIS LINE */
+        var n = window
+          , i = document;
+        if (-1 < i.URL.indexOf('__wingify_disable__') || n._wingify_code)
+            return;
+        var t = !1
+          , r = i.currentScript
+          , nonce = r && r.nonce
+          , e = {
+            sT: settings_tolerance,
+            hES: hide_element_style,
+            hE: hide_element
+        };
+        try {
+            e = Object.assign(e, JSON.parse(localStorage.getItem('_wingify_' + account_id + '_config')))
+        } catch (e) {}
+        var code = {
+            script: r,
+            nonce: nonce,
+            settings_tolerance: function() {
+                return e.sT
+            },
+            hide_element: function() {
+                return performance.getEntriesByName('first-contentful-paint')[0] ? '' : e.hE
+            },
+            hide_element_style: function() {
+                return '{' + e.hES + '}'
+            },
+            getVersion: function() {
+                return version
+            },
+            finish: function() {
+                var e;
+                !t && (t = !0,
+                e = i.getElementById('_vis_opt_path_hides')) && e.parentNode.removeChild(e)
+            },
+            finished: function() {
+                return t
+            },
+            addScript: function(e, s) {
+                fetch(e, {
+                    priority: 'high',
+                    signal: s && s.signal
+                }).then(function(e) {
+                    if (!e.ok)
+                        throw 0;
+                    return e.text()
+                }).then(function(s) {
+                    if (!t) {
+                        var o = i.createElement('script');
+                        try {
+                            Object.defineProperty(o, 'src', {
+                                value: e
+                            })
+                        } catch (e) {}
+                        nonce && o.setAttribute('nonce', nonce),
+                        o.text = s,
+                        i.head.appendChild(o)
                     }
-                };
-                n._vwo_code = code;
-                code.init();
+                }).catch(function() {
+                    code.finish()
+                })
+            },
+            init: function() {
+                if (typeof n.fetch !== 'function' || typeof n.AbortController !== 'function') {return;}
+                var s = new AbortController;
+                n._settings_timer = setTimeout(function() {
+                    code.finish(),
+                    s && s.abort()
+                }, this.settings_tolerance());
+                var e, t = this.hide_element();
+                t && ((e = i.createElement('style')).id = '_vis_opt_path_hides',
+                nonce && e.setAttribute('nonce', nonce),
+                e.textContent = t + this.hide_element_style(),
+                i.head.appendChild(e)),
+                this.addScript('https://edge.wingify.net/tag/' + account_id + '.js', s)
             }
-            )();
-        </script>
-        <!-- End VWO Async SmartCode -->
+        };
+        n._wingify_code = code;
+        code.init();
+    }
+    )();
+</script>
+<!-- End Wingify Async SmartCode -->
+
 
 
 </head>
